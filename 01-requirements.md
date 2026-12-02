@@ -47,9 +47,38 @@ genlayer --version
 
 > The public faucet requires the wallet to hold some ETH on mainnet. A fresh wallet usually can't use it — ask the team for gas with your stake request.
 
-## Portal
+## Portal + Telegram (do this first)
 
-1. Create an account on the GenLayer Portal and fill the validator form.
-2. Create a Telegram group, add the Deckard bot, and link it with `/bind <code>` from the portal.
+The GenLayer team supports validators through **Deckard**, a Telegram bot. Your stake, gas and LLM key all come through it.
+
+### 1. Portal account
+
+1. Sign in to the GenLayer Portal → **Validators**.
+2. Fill the validator form (operator name, website, networks you run).
+
+### 2. Telegram group with Deckard
+
+1. In Telegram create a **new group** just for your validator (e.g. `MyValidator x GenLayer`).
+2. Add **`@deckard_genlayer_bot`** to the group (check the username matches exactly).
+3. In the Portal: Validators → **Link a Telegram group** → **Generate code** (shown once, expires in 48 h).
+4. In the group send:
+
+   ```
+   /bind <code>
+   ```
+
+5. Deckard confirms the group is linked to your portal account. Direct messages to the bot are not supported — always use the group.
+
+### 3. What to ask Deckard (in the group)
+
+| You need | Send |
+|---|---|
+| Self-stake + gas | Your **owner** wallet address and a request for the 42,000 testnet GEN self-stake (mention the faucet needs mainnet ETH) |
+| LLM key | Your **age public key** (`age1...`, see [LLM](06-llm.md)) and a request for an LLM key |
+| Node check | `/status` — live health check of your validator |
+
+> Only ever send **public** addresses and the `age1...` public key. Never a private key, keystore or password.
+
+The team reviews requests by hand, so answers can take a few hours to a few days.
 
 Next: [Wallet & stake →](02-wallet.md)
