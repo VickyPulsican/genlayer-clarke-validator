@@ -46,4 +46,4 @@ A clean, tested, step-by-step guide to run a **GenLayer validator on Testnet Cla
 
 ## Author
 
-Maintained by **Vicky_Pulsican** · [gl1infra.online](https://gl1infra.online) · GitHub [@VickyPulsican](https://github.com/VickyPulsican)
+Maintained by **Vicky_Pulsican** · [vickypulsican.com](https://vickypulsican.com) · GitHub [@VickyPulsican](https://github.com/VickyPulsican)
